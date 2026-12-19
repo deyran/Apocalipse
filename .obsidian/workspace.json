@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a438026449f7b6d4",
+            "id": "5318ab9841cd0cea",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,7 +22,7 @@
             }
           },
           {
-            "id": "5318ab9841cd0cea",
+            "id": "3c978160a29f37d9",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -93,13 +93,11 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "8d6e49df6f53e368",
@@ -201,7 +199,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "a438026449f7b6d4",
+  "active": "5318ab9841cd0cea",
   "lastOpenFiles": [
     "CP 01/Geral.md",
     "Git.md",
